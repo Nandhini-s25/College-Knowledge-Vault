@@ -1,0 +1,91 @@
+/* Updated MaterialsList.css */
+.materials-page {
+    margin: 0;
+    padding: 0;
+    font-family: 'Roboto', sans-serif;
+    background: linear-gradient(135deg, #a1c4fd, #c2e9fb); /* Soft gradient for a fresh look */
+    color: #333;
+    min-height: 100vh; /* Ensures full-page coverage */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.materials-page .materials-container {
+    max-width: 850px;
+    margin: 40px auto;
+    padding: 30px;
+    background: #f9f9f9; /* Lighter background for a clean look */
+    border-radius: 15px; /* Rounded corners */
+    box-shadow: 0px 6px 20px rgba(0, 0, 0, 0.1); /* Softer shadow for depth */
+}
+
+.materials-page .materials-container h2 {
+    text-align: center;
+    font-size: 30px; /* Larger font for better emphasis */
+    color: #3f51b5; /* Vibrant color for titles */
+    margin-bottom: 25px;
+}
+
+.materials-page .semester-section {
+    margin-bottom: 35px;
+}
+
+.materials-page .semester-section h3 {
+    font-size: 24px; /* Slightly larger subheaders */
+    color: #00bcd4; /* Dynamic accent color */
+    margin-bottom: 15px;
+    border-bottom: 2px solid #ddd;
+    padding-bottom: 7px;
+}
+
+.materials-page .semester-section ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.materials-page .semester-section li {
+    padding: 12px;
+    background: #e3f2fd; /* Light blue for a soft touch */
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    margin-bottom: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: background 0.3s; /* Smooth hover effect */
+}
+
+.materials-page .semester-section li:hover {
+    background: #bbdefb; /* Slightly darker blue for hover */
+}
+
+.materials-page .semester-section li strong {
+    color: #555;
+    font-weight: bold;
+}
+
+.materials-page .semester-section li a {
+    text-decoration: none;
+    color: #3f51b5; /* Matches title color */
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+.materials-page .semester-section li a:hover {
+    color: #283593; /* Darker shade on hover */
+}
+
+/* Scrollbar customization */
+.materials-page::-webkit-scrollbar {
+    width: 10px;
+}
+
+.materials-page::-webkit-scrollbar-thumb {
+    background: #90a4ae; /* Neutral gray for scrollbar */
+    border-radius: 5px;
+}
+
+.materials-page::-webkit-scrollbar-thumb:hover {
+    background: #607d8b; /* Darker gray on hover */
+}
